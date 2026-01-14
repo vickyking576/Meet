@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0xUSER | Ethical Hacker Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Effects -->
+    <canvas id="matrix-bg"></canvas>
+    <div class="overlay"></div>
+    <div class="scanline"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <span class="bracket">[</span>0x<span class="accent">USER</span><span class="bracket">]</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about" data-text="About">About</a></li>
+            <li><a href="#skills" data-text="Skills">Skills</a></li>
+            <li><a href="#projects" data-text="Projects">Projects</a></li>
+            <li><a href="#contact" data-text="Contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <div class="glitch-wrapper">
+                <h1 class="glitch" data-text="SYSTEM_BREACH">SYSTEM_BREACH</h1>
+            </div>
+            <h2 class="console-text">
+                <span class="prompt">root@cyber:~#</span> 
+                <span id="typing-text"></span><span class="cursor">_</span>
+            </h2>
+            <div class="cta-container">
+                <a href="#projects" class="cyber-btn">
+                    <span class="btn-content">Initialize_Protocol_V2</span>
+                    <span class="btn-glitch"></span>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Interactive Terminal -->
+        <div class="terminal-window fade-in">
+            <div class="terminal-header">
+                <div class="buttons">
+                    <span class="close"></span>
+                    <span class="minimize"></span>
+                    <span class="maximize"></span>
+                </div>
+                <div class="title">bash -- 80x24</div>
+            </div>
+            <div class="terminal-body" id="fake-terminal">
+                <div class="output">
+                    <p class="success">[+] Establishing secure connection...</p>
+                    <p class="success">[+] Encryption keys exchanged.</p>
+                    <p class="warning">[!] Accessing restricted area.</p>
+                    <p>Welcome to the portfolio mainframe.</p>
+                    <p>Type 'help' for a list of commands.</p>
+                </div>
+                <div class="input-line">
+                    <span class="prompt">visitor@mainframe:~$</span>
+                    <input type="text" id="terminal-input" autocomplete="off" autofocus>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="hidden-section">
+        <h2 class="section-title"><span class="accent">./</span>About_Me</h2>
+        <div class="about-grid">
+            <div class="profile-card tilt-effect">
+                <div class="card-border"></div>
+                <div class="card-content">
+                    <i class="fa-solid fa-user-secret hacker-icon"></i>
+                    <h3>Identity: <span class="accent">Redacted</span></h3>
+                    <p>Status: <span class="success-text">Online</span></p>
+                    <p>Location: <span class="code-font">127.0.0.1</span></p>
+                </div>
+            </div>
+            <div class="about-text">
+                <p>I am a cybersecurity specialist dedicated to identifying vulnerabilities before they can be exploited. My philosophy revolves around proactive defense and ethical hacking practices.</p>
+                <br>
+                <div class="stats-box">
+                    <div class="stat">
+                        <span class="number">5+</span>
+                        <span class="label">Years Exp</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">50+</span>
+                        <span class="label">Audits</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">100%</span>
+                        <span class="label">Secure</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="hidden-section">
+        <h2 class="section-title"><span class="accent">./</span>Capabilities</h2>
+        <div class="skills-container">
+            <!-- Skill Category -->
+            <div class="skill-box">
+                <h3><i class="fa-solid fa-bug"></i> Offensive Security</h3>
+                <div class="bar-container">
+                    <div class="info"><span>Penetration Testing</span><span>90%</span></div>
+                    <div class="bar"><span class="fill" style="width:90%"></span></div>
+                </div>
+                <div class="bar-container">
+                    <div class="info"><span>Social Engineering</span><span>85%</span></div>
+                    <div class="bar"><span class="fill" style="width:85%"></span></div>
+                </div>
+            </div>
+
+            <!-- Skill Category -->
+            <div class="skill-box">
+                <h3><i class="fa-solid fa-shield-halved"></i> Defensive Ops</h3>
+                <div class="bar-container">
+                    <div class="info"><span>Network Security</span><span>95%</span></div>
+                    <div class="bar"><span class="fill" style="width:95%"></span></div>
+                </div>
+                <div class="bar-container">
+                    <div class="info"><span>Incident Response</span><span>80%</span></div>
+                    <div class="bar"><span class="fill" style="width:80%"></span></div>
+                </div>
+            </div>
+
+            <!-- Skill Category -->
+            <div class="skill-box">
+                <h3><i class="fa-solid fa-code"></i> Code & Scripts</h3>
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">Bash</span>
+                    <span class="tag">C++</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">Assembly</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="hidden-section">
+        <h2 class="section-title"><span class="accent">./</span>Projects</h2>
+        <div class="project-grid">
+            
+            <!-- Project Card 1 -->
+            <div class="project-card">
+                <div class="card-header">
+                    <i class="fa-solid fa-folder"></i>
+                    <div class="links">
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>PacketSniffer_Pro</h3>
+                <p>A Python-based network analysis tool for capturing and analyzing HTTP/HTTPS traffic in real-time.</p>
+                <ul class="tech-list">
+                    <li>Python</li>
+                    <li>Scapy</li>
+                    <li>Wireshark</li>
+                </ul>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="project-card">
+                <div class="card-header">
+                    <i class="fa-solid fa-folder"></i>
+                    <div class="links">
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>VulnScanner_Auto</h3>
+                <p>Automated script that aggregates Nmap and Nikto results into a readable PDF report for sysadmins.</p>
+                <ul class="tech-list">
+                    <li>Bash</li>
+                    <li>Nmap</li>
+                    <li>LaTeX</li>
+                </ul>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="project-card">
+                <div class="card-header">
+                    <i class="fa-solid fa-folder"></i>
+                    <div class="links">
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>KeyLogger_Defeat</h3>
+                <p>A Windows kernel driver designed to detect and block hooking techniques used by malicious keyloggers.</p>
+                <ul class="tech-list">
+                    <li>C++</li>
+                    <li>WinAPI</li>
+                    <li>Kernel</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="hidden-section">
+        <h2 class="section-title"><span class="accent">./</span>Secure_Link</h2>
+        <div class="contact-container">
+            <form id="contact-form">
+                <div class="input-group">
+                    <label>> Enter_Name:</label>
+                    <input type="text" required placeholder="_">
+                </div>
+                <div class="input-group">
+                    <label>> Enter_Email:</label>
+                    <input type="email" required placeholder="_">
+                </div>
+                <div class="input-group">
+                    <label>> Message_Payload:</label>
+                    <textarea required placeholder="_"></textarea>
+                </div>
+                <button type="submit" class="cyber-btn sm">
+                    <span class="btn-content">Transmit_Data</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+        <p class="copyright">© 2023 // NO RIGHTS RESERVED // COPYLEFT</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
